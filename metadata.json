@@ -1,0 +1,5 @@
+{
+  "name": "Gestión de Hallazgos y Planes",
+  "description": "Sistema de gestión operacional para reportar hallazgos (Tour Terreno, 5S, Auditoría, Análisis) y controlar planes de acción vinculados.",
+  "requestFramePermissions": []
+}
